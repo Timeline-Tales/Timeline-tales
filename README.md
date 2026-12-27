@@ -1,16 +1,13 @@
-## Hi there 👋
+## Hi there
 
-<!--
-**Timeline-Tales/Timeline-tales** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Timeline Tales
 
-Here are some ideas to get you started:
+I explore cybersecurity from the defender's side and write down what I find along the way.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I do
+- **Hands-on labs** in isolated virtual machines
+- **Small scripts** that make everyday tasks easier
+- **Notes and resources** collected and organized for other beginners
+
+### What I'm drawn to
+Malware analysis, digital forensics and understanding how attackers think.
