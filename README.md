@@ -1,6 +1,5 @@
 ## Hi there
 
-# Timeline Tales
 
 I explore cybersecurity from the defender's side and write down what I find along the way.
 
